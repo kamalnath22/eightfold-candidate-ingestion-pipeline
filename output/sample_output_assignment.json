@@ -1,0 +1,204 @@
+[
+  {
+    "candidate_id": "7ec0421f-785b-4d62-a635-10245ca6fa94",
+    "name": "Alice Smith",
+    "email": "alice.smith@example.com",
+    "phone": "+15550199901",
+    "skills": [
+      "Python",
+      "SQL",
+      "AWS",
+      "Git"
+    ],
+    "experience": [
+      {
+        "company": "Google",
+        "title": "Software Engineer",
+        "start": "2021-06",
+        "end": "Present",
+        "summary": "Worked on core infrastructure services and database scaling."
+      }
+    ],
+    "education": [
+      {
+        "institution": "Stanford University",
+        "degree": "M.S.",
+        "field": "Computer Science",
+        "end_year": 2021
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter.csv",
+        "method": "csv_ingest"
+      },
+      {
+        "field": "full_name",
+        "source": "resume_1.txt",
+        "method": "exact_match_merge"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter.csv, resume_1.txt",
+        "method": "exact_match_merge"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter.csv, resume_1.txt",
+        "method": "exact_match_merge"
+      },
+      {
+        "field": "links",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "headline",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "skills[Python]",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "skills[SQL]",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "skills[AWS]",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "skills[Git]",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "experience",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "education",
+        "source": "resume_1.txt",
+        "method": "regex_heuristics"
+      }
+    ],
+    "overall_confidence": 0.75
+  },
+  {
+    "candidate_id": "6a346086-8ced-418f-8ca0-40386f281ebf",
+    "name": "Bob Jones",
+    "email": "bob.jones@example.com",
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter.csv",
+        "method": "csv_ingest"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter.csv",
+        "method": "csv_ingest"
+      }
+    ],
+    "overall_confidence": 0.9
+  },
+  {
+    "candidate_id": "c51ef2ca-f3a5-4f13-a229-dda0d6ad69b9",
+    "name": "Charlie Brown",
+    "email": "charlie.brown@example.com",
+    "phone": "+1555019903",
+    "skills": [
+      "Go",
+      "Kubernetes",
+      "Docker"
+    ],
+    "experience": [
+      {
+        "company": "Netflix",
+        "title": "Senior Engineer",
+        "start": "2022-01",
+        "end": "2025-12",
+        "summary": "Designed video encoding pipeline services."
+      }
+    ],
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter.csv",
+        "method": "csv_ingest"
+      },
+      {
+        "field": "full_name",
+        "source": "resume_2.txt",
+        "method": "exact_match_merge"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter.csv, resume_2.txt",
+        "method": "exact_match_merge"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter.csv, resume_2.txt",
+        "method": "exact_match_merge"
+      },
+      {
+        "field": "links",
+        "source": "resume_2.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "skills[Go]",
+        "source": "resume_2.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "skills[Kubernetes]",
+        "source": "resume_2.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "skills[Docker]",
+        "source": "resume_2.txt",
+        "method": "regex_heuristics"
+      },
+      {
+        "field": "experience",
+        "source": "resume_2.txt",
+        "method": "regex_heuristics"
+      }
+    ],
+    "overall_confidence": 0.8
+  },
+  {
+    "candidate_id": "f3cfb70c-e0f2-45f3-9357-d31dd463fee4",
+    "name": "Diana Prince",
+    "email": "diana.prince@example.com",
+    "phone": "+1555019905",
+    "provenance": [
+      {
+        "field": "full_name",
+        "source": "recruiter.csv",
+        "method": "csv_ingest"
+      },
+      {
+        "field": "emails",
+        "source": "recruiter.csv",
+        "method": "csv_ingest"
+      },
+      {
+        "field": "phones",
+        "source": "recruiter.csv",
+        "method": "csv_ingest"
+      }
+    ],
+    "overall_confidence": 0.9
+  }
+]

@@ -1,0 +1,23 @@
+[
+  {
+    "id": "d485cb93-9ce9-4ec7-b543-24682d953b16",
+    "candidate_name": "ALICE SMITH",
+    "primary_email": "alice.smith@example.com",
+    "headline": "Experienced backend engineer specializing in scalable system design."
+  },
+  {
+    "id": "ad809937-0ce5-4306-a082-528ef9dc33a5",
+    "candidate_name": "BOB JONES",
+    "primary_email": "bob.jones@example.com"
+  },
+  {
+    "id": "fe423856-0133-4614-a115-8c443f6d343a",
+    "candidate_name": "CHARLIE BROWN",
+    "primary_email": "charlie.brown@example.com"
+  },
+  {
+    "id": "364041b4-b0ea-4b60-a56c-ab71d800001a",
+    "candidate_name": "DIANA PRINCE",
+    "primary_email": "diana.prince@example.com"
+  }
+]

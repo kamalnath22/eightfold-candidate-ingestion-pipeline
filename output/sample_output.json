@@ -1,0 +1,135 @@
+[
+  {
+    "candidate_id": "58a33759-61d5-4344-928e-efdb5bdb3a9b",
+    "name": "Alice Smith",
+    "emails": [
+      "alice.smith@example.com"
+    ],
+    "phones": [
+      "+15550199901"
+    ],
+    "location": {
+      "city": null,
+      "country": null
+    },
+    "experience": [
+      {
+        "company": "Google",
+        "title": "Software Engineer",
+        "start": "2021-06",
+        "end": "Present",
+        "summary": "Worked on core infrastructure services and database scaling."
+      }
+    ],
+    "skills": [
+      {
+        "name": "Python",
+        "confidence": 0.6,
+        "sources": [
+          "resume_1.txt"
+        ]
+      },
+      {
+        "name": "SQL",
+        "confidence": 0.6,
+        "sources": [
+          "resume_1.txt"
+        ]
+      },
+      {
+        "name": "AWS",
+        "confidence": 0.6,
+        "sources": [
+          "resume_1.txt"
+        ]
+      },
+      {
+        "name": "Git",
+        "confidence": 0.6,
+        "sources": [
+          "resume_1.txt"
+        ]
+      }
+    ],
+    "overall_confidence": 0.75
+  },
+  {
+    "candidate_id": "3aed944e-465f-44a4-ac8a-4eb0305442df",
+    "name": "Bob Jones",
+    "emails": [
+      "bob.jones@example.com"
+    ],
+    "phones": null,
+    "location": {
+      "city": null,
+      "country": null
+    },
+    "experience": null,
+    "skills": null,
+    "overall_confidence": 0.9
+  },
+  {
+    "candidate_id": "ff6d9700-fe6a-4a7a-9bc3-d1d0aca53d8a",
+    "name": "Charlie Brown",
+    "emails": [
+      "charlie.brown@example.com"
+    ],
+    "phones": [
+      "+1555019903"
+    ],
+    "location": {
+      "city": null,
+      "country": null
+    },
+    "experience": [
+      {
+        "company": "Netflix",
+        "title": "Senior Engineer",
+        "start": "2022-01",
+        "end": "2025-12",
+        "summary": "Designed video encoding pipeline services."
+      }
+    ],
+    "skills": [
+      {
+        "name": "Go",
+        "confidence": 0.6,
+        "sources": [
+          "resume_2.txt"
+        ]
+      },
+      {
+        "name": "Kubernetes",
+        "confidence": 0.6,
+        "sources": [
+          "resume_2.txt"
+        ]
+      },
+      {
+        "name": "Docker",
+        "confidence": 0.6,
+        "sources": [
+          "resume_2.txt"
+        ]
+      }
+    ],
+    "overall_confidence": 0.8
+  },
+  {
+    "candidate_id": "06f69a5d-cb54-4bd7-82cf-f879e536a558",
+    "name": "Diana Prince",
+    "emails": [
+      "diana.prince@example.com"
+    ],
+    "phones": [
+      "+1555019905"
+    ],
+    "location": {
+      "city": null,
+      "country": null
+    },
+    "experience": null,
+    "skills": null,
+    "overall_confidence": 0.9
+  }
+]

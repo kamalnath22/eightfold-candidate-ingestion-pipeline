@@ -1,0 +1,21 @@
+Alice Smith
+alice.smith@example.com | (555) 019-9901 | https://linkedin.com/in/alicesmith
+
+Summary:
+Experienced backend engineer specializing in scalable system design.
+
+Skills:
+Python, SQL, AWS, Git
+
+Experience:
+Company: Google
+Title: Software Engineer
+Start: June 2021
+End: Present
+Summary: Worked on core infrastructure services and database scaling.
+
+Education:
+Institution: Stanford University
+Degree: M.S.
+Field: Computer Science
+End Year: 2021

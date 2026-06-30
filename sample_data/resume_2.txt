@@ -1,0 +1,12 @@
+Charlie Brown
+charlie.brown@example.com | +1555019903 | https://github.com/charliebrown
+
+Skills:
+Go, Kubernetes, Docker
+
+Experience:
+Company: Netflix
+Title: Senior Engineer
+Start: 2022-01
+End: 2025-12
+Summary: Designed video encoding pipeline services.

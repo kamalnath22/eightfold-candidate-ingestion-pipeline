@@ -1,0 +1,11 @@
+{
+  "fields": [
+    {"path": "id", "from": "candidate_id", "type": "string", "required": true},
+    {"path": "candidate_name", "from": "full_name", "type": "string", "required": true, "normalize": "uppercase"},
+    {"path": "primary_email", "from": "emails.0", "type": "string", "required": false},
+    {"path": "headline", "from": "headline", "type": "string", "required": false},
+    {"path": "experience_years", "from": "years_experience", "type": "number", "required": false}
+  ],
+  "include_confidence": false,
+  "on_missing": "omit"
+}

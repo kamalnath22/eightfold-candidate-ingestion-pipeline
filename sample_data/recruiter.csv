@@ -1,0 +1,6 @@
+name,email,phone,current_company,title
+Alice Smith,alice.smith@example.com,+15550199901,Google,Software Engineer
+Bob Jones,bob.jones@example.com,,Meta,Product Manager
+Charlie Brown,charlie.brown@example.com,+1555019903,Netflix,Senior Engineer
+Alice Smith,alice.smith@example.com,+15550199901,Google,Software Engineer II
+Diana Prince,diana.prince@example.com,+1555019905,Amazon,Solutions Architect
